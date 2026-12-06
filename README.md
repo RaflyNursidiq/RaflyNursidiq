@@ -1,4 +1,9 @@
-## Hi there 👋
+### Halo, saya Mohamad Rafly Nursidiq 👋
+
+Saat ini saya sedang belajar dan membangun proyek di bidang **IoT dan Renewable Energy**.
+
+- 🌱 **Sedang dipelajari:** Python, C++, Git & GitHub
+- 📫 **Kontak:** www.linkedin.com/in/mohamadraflynursidiq
 
 <!--
 **RaflyNursidiq/RaflyNursidiq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
